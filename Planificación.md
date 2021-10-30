@@ -1,0 +1,1 @@
+Planificación temporal del Grupo de Trabajo.
